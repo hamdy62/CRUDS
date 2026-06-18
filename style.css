@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color:#222;
+    color:#fff;
+    font-family: system-ui;
+}
+
+.CRUDS{
+    width: 80%;
+    margin: auto;   
+}
+
+.head{
+    text-align: center;
+    text-transform: uppercase;
+    margin: 10px 0;
+}
+
+input{
+    width: 100%;
+    height: 30px;
+    outline: none;
+    border: none;
+    margin: 4px 0;
+    background: #111;;
+    border-radius: 10px;
+    padding: 4px;
+    color: #fff;
+}
+
+input:focus{
+    background: #000;
+    transform: scale(1.05);
+}
+
+.price input{
+    width: 20%;
+}
+
+#total{
+    background: red;
+    padding: 5px 2px;
+    border-radius: 5px;
+}
+
+#total::before{
+    content: 'Total: ';
+}
+
+button{
+    width: 100%;
+    height: 30px;
+    border: none;
+    cursor: pointer;
+    background: #310044;
+    color:#fff;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+button:hover{
+    background: #47145c;
+    letter-spacing: 1px;
+}
+
+#deleteAll{
+    margin: 10px 0;
+}
+
+.btnSearch{
+    display: flex;
+    justify-content: space-between;
+}
+.btnSearch button{
+    width: 48%;
+}
+
+table{
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+}
+
+table th{
+    text-transform: uppercase;
+}
+
+th,td{
+    padding: 5px;
+}
